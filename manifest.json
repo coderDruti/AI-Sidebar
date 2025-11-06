@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "AI Web Page Chatbot",
+  "version": "1.0",
+  "description": "An AI-powered chatbot that allows you to chat with the content of your current web page.",
+  "permissions": [
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": {
+      "48": "icons/icon48.svg"
+    }
+  },
+  "icons": {
+    "48": "icons/icon48.svg"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' https://cdn.tailwindcss.com https://aistudiocdn.com; object-src 'self';"
+  }
+}

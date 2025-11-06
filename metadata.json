@@ -1,0 +1,5 @@
+{
+  "name": "AI Web Page Chatbot",
+  "description": "An AI-powered chatbot that allows you to chat with the content of any web page. Simply provide a URL and start asking questions.",
+  "requestFramePermissions": []
+}
